@@ -52,3 +52,7 @@ Version 3
 Version 4
   •	Added the HandDetector to detect the hand for distance detection testing.
   •	Installed cvzone==1.5.6.
+
+Version 5
+  •	Improve the FPS by 10 in the laptop by removing cv2.imshow().
+  •	Improved the FPS by 1 in the Raspberry Pi by removing cv2.imshow().

@@ -11,11 +11,11 @@ while True:
     success, image = cap.read()
     hands, image = detector.findHands(image)
 
-    if hands:
-        lmList = hands[0]['lmList']
-        print(lmList)
-        x1, y1 = lmList[5]
-        x2, y2 = lmList[17]
+#     if hands:
+#         lmList = hands[0]['lmList']
+#         print(lmList)
+#         x1, y1 = lmList[5]
+#         x2, y2 = lmList[17]
     
     cv2.imshow("Image", image)
     if cv2.waitKey(5) & 0xFF == 27:

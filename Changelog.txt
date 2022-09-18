@@ -1,10 +1,46 @@
 Version 1.
-•	Used TensorFlow Lite for the human detection and following.
-•	Tried to use TensorFlow Lite for the Fall Detection as well.
+  •	Used TensorFlow Lite for the human detection and following.
+  •	Tried to use TensorFlow Lite for the Fall Detection as well.
 
 Version 2.
-•	Updated the Raspberry Pi4 Buster to accompany the libraries of version:
-o	opencv-python == 4.5.5.62
-o	opencv-contrib-python == 4.5.5.62
-o	numpy == 1.21.4
-o	mediapipe-rpi4
+  •	Updated the Raspberry Pi4 Buster to accompany the libraries of version:
+    o	opencv-python == 4.5.5.62
+    o	opencv-contrib-python == 4.5.5.62
+    o	numpy == 1.21.4
+    o	mediapipe-rpi4
+
+Version 2.1.
+  •	Added Pose Estimation algorithm into the Raspberry Pi 4.
+  •	Current FPS in the Raspberry Pi 4 is 4 to 6.
+  •	Added Human Detection algorithm into the Raspberry Pi 4 as well.
+  •	Planning to use the Pose Estimation algorithm to do both the fall detection and the human following.
+
+Version 2.2.
+  •	Installed the libraries of the following into my laptop’s CMD System32.
+    o	boto
+    o	certifi
+    o	chardet
+    o	cycler
+    o	dataclasses
+    o	future
+    o	idna
+    o	kiwisolver
+    o	matplotlib>=3.3.1
+    o	numpy>=1.19.1
+    o	opencv-python
+    o	openpifpaf>=0.11.7
+    o	pandas>=1.1.1
+    o	Pillow>=7.2.0
+    o	pyparsing
+    o	pysparkling
+    o	python-dateutil
+    o	python-json-logger
+    o	pytz
+    o	requests
+    o	scipy
+    o	six
+    o	torch>=1.6.0
+    o	torchvision>=0.7.0
+    o	urllib3==1.26.5
+  •	The Fall Detection didn’t work.
+  •	Trying with PyCharm.

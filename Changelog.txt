@@ -56,3 +56,11 @@ Version 4
 Version 5
   •	Improve the FPS by 10 in the laptop by removing cv2.imshow().
   •	Improved the FPS by 1 in the Raspberry Pi by removing cv2.imshow().
+
+Version 6
+  •	Started printing the landmarks using;
+    o	Print(results.pose_landmarks).
+  •	Configured landmarks using;
+    o	Point = results.pose_landmarks.
+  •	Captured the landmarks into variables.
+  •	Calculating the lengths between the shoulder points using the sqrt function.

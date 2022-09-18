@@ -44,3 +44,7 @@ Version 2.2.
     o	urllib3==1.26.5
   •	The Fall Detection didn’t work.
   •	Trying with PyCharm.
+
+Version 3
+  •	Improve the FPS by 10 in the laptop by removing cv2.imshow().
+  •	Improved the FPS by 1 in the Raspberry Pi by removing cv2.imshow().

@@ -1,0 +1,10 @@
+Version 1.
+•	Used TensorFlow Lite for the human detection and following.
+•	Tried to use TensorFlow Lite for the Fall Detection as well.
+
+Version 2.
+•	Updated the Raspberry Pi4 Buster to accompany the libraries of version:
+o	opencv-python == 4.5.5.62
+o	opencv-contrib-python == 4.5.5.62
+o	numpy == 1.21.4
+o	mediapipe-rpi4

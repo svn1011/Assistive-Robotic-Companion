@@ -64,3 +64,14 @@ Version 6
     o	Point = results.pose_landmarks.
   •	Captured the landmarks into variables.
   •	Calculating the lengths between the shoulder points using the sqrt function.
+
+Version 7
+  •	Added the Hip landmarks for calculation of the centroid (Centroid not yet calculated).
+  •	Estimated a linear equation of y = -100x + 90 to get an estimation of the true length from the camera.
+  •	Displayed the integer value of the floating actual value.
+  •	Issue;
+    o	If shoulder not detected, the code won’t run. (Try to fix with IF condition).
+    o	IF results:
+  •	The Result issue is solved by writing 
+    o	IF point: then continue.
+  •	Added the calculation of the middle point of the shoulder and the middle point of the hip.

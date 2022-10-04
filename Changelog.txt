@@ -75,3 +75,16 @@ Version 7
   •	The Result issue is solved by writing 
     o	IF point: then continue.
   •	Added the calculation of the middle point of the shoulder and the middle point of the hip.
+
+Version 8
+  •	Installed the following library;
+    o	Wand==0.6.10
+    o	tk==0.1.0
+  •	Unintalled the following library;
+    o	Wand==0.6.10
+  •	Calculated the centroid of the torso using midpoints of the shoulder and the waist and the then the midpoint of the 2 midpoints.
+  •	The centroid of the torso bounded polygon is drawn on the frame.
+  •	Drew the center Torso Line using cv2.line.
+  •	Calculated the angle of the Torso Line.
+  •	Time taken to fall calculated using time.time() function.
+  •	Fall Detection Logical approach testing started.

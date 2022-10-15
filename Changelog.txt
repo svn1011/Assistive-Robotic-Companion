@@ -88,3 +88,12 @@ Version 8
   •	Calculated the angle of the Torso Line.
   •	Time taken to fall calculated using time.time() function.
   •	Fall Detection Logical approach testing started.
+
+Version 9
+  •	Enabled the remote gpio in the raspberry pi 4.
+  •	Enabled pigpiod at bootup in the raspberry pi.
+  •	Installed the following library using pip install gpiozero pigpio:
+    o	colorzero-2.0
+    o	gpiozero-1.6.2
+    o	pigpio-1.78
+  •	remote gpio works

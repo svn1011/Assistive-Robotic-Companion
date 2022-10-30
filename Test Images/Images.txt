@@ -1,0 +1,4 @@
+This folder contains the following images:
+  mic.png
+  clock.png
+  play.png

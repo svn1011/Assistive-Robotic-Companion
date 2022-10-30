@@ -97,3 +97,60 @@ Version 9
     o	gpiozero-1.6.2
     o	pigpio-1.78
   •	remote gpio works
+
+Version 9-1
+  •	Created a Test_ButtonV2.py where only run command button is there.
+  •	The run command button is linked to the sample SoftwareV9-1.py where the python script breaks after fall detection.
+  •	Installed the following libraries using pip3 install customtkinter:
+    o	customtkinter-4.6.3
+    o	darkdetect-0.7.1
+  •	Created a Test_ButtonV3.py with improved GUI using customtkinter.
+  •	Added an image to the Button.
+  •	Installed the following library:
+    o	pyinstaller==5.5
+    o	gtts
+    o	SpeechRecognition==3.8.1
+    o	playsound==1.3.0
+    o	pyttsx3
+    o	pywhatkit
+    o	datetime==4.7
+    o	pyjokes==0.6.0
+    o	winshell==0.6
+    o	keyboard== 0.13.5
+  •	Created the Virtual Assistant and added to the GUI.
+  •	Created an Alarm.py which tell the user to take the Medicine.
+  •	Updated the Test_ButtonV3.py to run fall detection, assistant and clock simultaneously using threading. But the issue is : The threads run only once.
+  •	Updated the SoftwareV9-1.py to send a message through WhatsApp immediately after a fall is detected. The library is pywhatkit and the function is sendwhatmsg_instantly.
+  •	Updated the Test_ButtonV3.py so that the GUI has LIGHT mode and DARK mode as well.
+  •	It is a drop down button where you can select LIGHT, DARK and SYSTEM.
+  •	Upgraded the pip to 22.3
+  •	Installed the following libraries:
+    o	pip install pyside6
+      	PySide6-Addons-6.4.0
+      	PySide6-Essentials-6.4.0
+      	pyside6-6.4.0
+      	shiboken6-6.4.0
+    o	pip install pyqt6-tools
+      	PyQt6-Qt6-6.4.0
+      	PyQt6-sip-13.4.0
+      	click-7.1.2
+      	pyqt6-6.1.0
+      	pyqt6-plugins-6.1.0.2.2
+      	pyqt6-tools-6.1.0.3.2
+      	python-dotenv-0.21.0
+      	qt6-applications-6.1.0.2.2
+      	qt6-tools-6.1.0.1.2
+    o	pip install pyqtdarktheme
+      	pyqtdarktheme-1.1.0
+    o	pip install pyqt5ac
+      	PyQt5-5.15.7
+      	PyQt5-Qt5-5.15.2
+      	PyQt5-sip-12.11.0
+      	pyqt5ac-1.2.1
+      	pyyaml-6.0
+  •	created 2 GUI using QT designer. Need to bind the functions to the GUI.
+  •	Uninstalled pyside6 and all the above libraries in the pyside6 section to run fall detector
+  •	Install pyside6 to launch the GUI, then uninstall pyside6 to run fall detector.
+  •	Installed pyside2.
+  •	Installed the following library:
+    o	pip install pyside6==6.0.0
